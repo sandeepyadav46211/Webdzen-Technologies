@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Media Content Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📅 Social Media Content Planner</h1>
+  </header>
+
+  <div class="container">
+
+    <!-- Form -->
+    <div class="form">
+      <input type="text" id="title" placeholder="Post Title">
+      <textarea id="caption" placeholder="Write caption..."></textarea>
+      <input type="text" id="hashtags" placeholder="#hashtags">
+      
+      <select id="platform">
+        <option value="Instagram">Instagram</option>
+        <option value="Twitter">Twitter</option>
+        <option value="LinkedIn">LinkedIn</option>
+      </select>
+
+      <input type="date" id="date">
+
+      <button onclick="addPost()">Add Post</button>
+    </div>
+
+    <!-- Posts Display -->
+    <div class="posts" id="posts"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
